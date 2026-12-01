@@ -87,4 +87,4 @@ Everything in this portfolio is from my own lab environment. Credentials, keys, 
 
 - LinkedIn: [your profile link]
 - Email: [professional email address]
-- GitHub: [your username]
+- GitHub: JakeJBlock
